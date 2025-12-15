@@ -1,0 +1,4 @@
+C:/Users/Rogerio/Pictures/so-2025-26-trabalho3-t3-filipa-beatriz-main/so-2025-26-trabalho3-t3-filipa-beatriz-main/cmake-build-debug/CMakeFiles/ossim.dir
+C:/Users/Rogerio/Pictures/so-2025-26-trabalho3-t3-filipa-beatriz-main/so-2025-26-trabalho3-t3-filipa-beatriz-main/cmake-build-debug/CMakeFiles/app-io.dir
+C:/Users/Rogerio/Pictures/so-2025-26-trabalho3-t3-filipa-beatriz-main/so-2025-26-trabalho3-t3-filipa-beatriz-main/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Rogerio/Pictures/so-2025-26-trabalho3-t3-filipa-beatriz-main/so-2025-26-trabalho3-t3-filipa-beatriz-main/cmake-build-debug/CMakeFiles/rebuild_cache.dir
